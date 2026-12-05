@@ -46,6 +46,7 @@ span{
 
 .person{
     display: flex;
+    flex-direction: row;
     position: fixed;
     top: 0;
     background: goldenrod;
