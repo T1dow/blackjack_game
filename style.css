@@ -1,0 +1,60 @@
+body{
+    background: green;
+    color: white;
+    font-family: cursive;
+    margin: 0;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* height: 100vh; */
+    text-align: center;
+    margin-top: 100px;
+    
+
+}
+.container h1{
+    color: inherit;
+    font-size: 40px;
+    font-weight: 800;
+    font-style: bold;
+    /* margin-top: 100px; */
+}
+
+.container p{
+    font-size: 30px;
+    margin: 0;
+    padding: 10px;
+}
+
+span{
+    color: goldenrod;
+    font-size: 30px;
+}
+
+.btn__container button{
+    font-family: inherit;
+    background: goldenrod;
+    color: darkgreen;
+    font-size: 20px;
+    font-weight: 900;
+    padding: 10px 20px;
+    border: none;
+}
+
+.person{
+    display: flex;
+    position: fixed;
+    top: 0;
+    background: goldenrod;
+    margin: 0;
+    width: 100%;
+}
+
+
+.person p{
+    padding: 20px;
+    color: darkgreen;
+}
