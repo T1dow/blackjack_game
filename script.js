@@ -16,6 +16,11 @@ let hasJackPot = false;
 function getRandom(){
    
     let randonNumber = Math.floor(Math.random()*13)+1;
+    if(randonNumber === 10){
+        randonNumber = 10;
+    }else if(randonNumber ===1){
+        randonNumber = 11;
+    }
     return randonNumber;
 }
 
